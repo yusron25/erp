@@ -1,0 +1,15 @@
+# Override HTTPS/TLS — pakai bersama docker-compose.yml:
+#
+#   1. Buat sertifikat (LAN):  sh deploy/gen-selfsigned-cert.sh erp.local 192.168.1.10
+#      atau taruh fullchain.pem + privkey.pem dari CA/Let's Encrypt di ./deploy/certs/
+#   2. Set USE_HTTPS=True di .env
+#   3. docker compose -f docker-compose.yml -f docker-compose.https.yml up -d --build
+#
+# Nginx akan melayani :443 (TLS) dan mengalihkan :80 -> :443.
+services:
+  frontend:
+    ports:
+      - "443:443"          # ditambahkan ke 80:80 dari file dasar
+    volumes:
+      - ./frontend/nginx.https.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/certs:/etc/nginx/certs:ro

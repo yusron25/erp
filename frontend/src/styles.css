@@ -1,0 +1,47 @@
+:root {
+  --app-canvas: #f6f7f9;
+}
+
+body {
+  background-color: var(--app-canvas);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Scrollbar halus, ala aplikasi enterprise */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--mantine-color-gray-3) transparent;
+}
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--mantine-color-gray-3);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--mantine-color-gray-4);
+  background-clip: content-box;
+}
+
+/* Tautan aktif sidebar: aksen kiri + latar lembut */
+.erp-navlink[data-active] {
+  background-color: var(--mantine-color-brand-0) !important;
+  color: var(--mantine-color-brand-7) !important;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--mantine-color-brand-6);
+}
+.erp-navlink[data-active] .mantine-NavLink-label {
+  font-weight: 600;
+}
+
+.erp-usermenu {
+  transition: background-color 120ms ease;
+}
+.erp-usermenu:hover {
+  background-color: var(--mantine-color-gray-1);
+}

@@ -1,0 +1,3086 @@
+[
+{
+"code": 1107,
+"name": "Kab. Aceh Barat",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1112,
+"name": "Kab. Aceh Barat Daya",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1108,
+"name": "Kab. Aceh Besar",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1116,
+"name": "Kab. Aceh Jaya",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1103,
+"name": "Kab. Aceh Selatan",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1102,
+"name": "Kab. Aceh Singkil",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1114,
+"name": "Kab. Aceh Tamiang",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1106,
+"name": "Kab. Aceh Tengah",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1104,
+"name": "Kab. Aceh Tenggara",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1105,
+"name": "Kab. Aceh Timur",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1111,
+"name": "Kab. Aceh Utara",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 3101,
+"name": "Kab. Adm. Kepulauan Seribu",
+"province_code": 3100,
+"province_name": "DKI Jakarta"
+},
+{
+"code": 1307,
+"name": "Kab. Agam",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 5307,
+"name": "Kab. Alor",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 1208,
+"name": "Kab. Asahan",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 9415,
+"name": "Kab. Asmat",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 5103,
+"name": "Kab. Badung",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 6311,
+"name": "Kab. Balangan",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 3204,
+"name": "Kab. Bandung",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3217,
+"name": "Kab. Bandung Barat",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 7202,
+"name": "Kab. Banggai",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 7201,
+"name": "Kab. Banggai Kepulauan",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 7211,
+"name": "Kab. Banggai Laut",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 1901,
+"name": "Kab. Bangka",
+"province_code": 1900,
+"province_name": "Kep. Bangka Belitung"
+},
+{
+"code": 1903,
+"name": "Kab. Bangka Barat",
+"province_code": 1900,
+"province_name": "Kep. Bangka Belitung"
+},
+{
+"code": 1905,
+"name": "Kab. Bangka Selatan",
+"province_code": 1900,
+"province_name": "Kep. Bangka Belitung"
+},
+{
+"code": 1904,
+"name": "Kab. Bangka Tengah",
+"province_code": 1900,
+"province_name": "Kep. Bangka Belitung"
+},
+{
+"code": 3526,
+"name": "Kab. Bangkalan",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 5106,
+"name": "Kab. Bangli",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 6303,
+"name": "Kab. Banjar",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 3304,
+"name": "Kab. Banjarnegara",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 7303,
+"name": "Kab. Bantaeng",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3402,
+"name": "Kab. Bantul",
+"province_code": 3400,
+"province_name": "DI Yogyakarta"
+},
+{
+"code": 1607,
+"name": "Kab. Banyuasin",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 3302,
+"name": "Kab. Banyumas",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3510,
+"name": "Kab. Banyuwangi",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 6304,
+"name": "Kab. Barito Kuala",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 6204,
+"name": "Kab. Barito Selatan",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 6212,
+"name": "Kab. Barito Timur",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 6205,
+"name": "Kab. Barito Utara",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 7310,
+"name": "Kab. Barru",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3325,
+"name": "Kab. Batang",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 1504,
+"name": "Kab. Batang Hari",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 1219,
+"name": "Kab. Batu Bara",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 3216,
+"name": "Kab. Bekasi",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1902,
+"name": "Kab. Belitung",
+"province_code": 1900,
+"province_name": "Kep. Bangka Belitung"
+},
+{
+"code": 1906,
+"name": "Kab. Belitung Timur",
+"province_code": 1900,
+"province_name": "Kep. Bangka Belitung"
+},
+{
+"code": 5306,
+"name": "Kab. Belu",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 1117,
+"name": "Kab. Bener Meriah",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1408,
+"name": "Kab. Bengkalis",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 6102,
+"name": "Kab. Bengkayang",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 1701,
+"name": "Kab. Bengkulu Selatan",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 1709,
+"name": "Kab. Bengkulu Tengah",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 1703,
+"name": "Kab. Bengkulu Utara",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 6405,
+"name": "Kab. Berau",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 9409,
+"name": "Kab. Biak Numfor",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 5206,
+"name": "Kab. Bima",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 2102,
+"name": "Kab. Bintan",
+"province_code": 2100,
+"province_name": "Kepulauan Riau"
+},
+{
+"code": 1110,
+"name": "Kab. Bireuen",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 3505,
+"name": "Kab. Blitar",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3316,
+"name": "Kab. Blora",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 7501,
+"name": "Kab. Boalemo",
+"province_code": 7500,
+"province_name": "Gorontalo"
+},
+{
+"code": 3201,
+"name": "Kab. Bogor",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3522,
+"name": "Kab. Bojonegoro",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7101,
+"name": "Kab. Bolaang Mengondow",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 7110,
+"name": "Kab. Bolaang Mongondow Selatan",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 7111,
+"name": "Kab. Bolaang Mongondow Timur",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 7107,
+"name": "Kab. Bolaang Mongondow Utara",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 7406,
+"name": "Kab. Bombana",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 3511,
+"name": "Kab. Bondowoso",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7311,
+"name": "Kab. Bone",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 7504,
+"name": "Kab. Bone Bolango",
+"province_code": 7500,
+"province_name": "Gorontalo"
+},
+{
+"code": 9413,
+"name": "Kab. Boven Digoel",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 3309,
+"name": "Kab. Boyolali",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3329,
+"name": "Kab. Brebes",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 5108,
+"name": "Kab. Buleleng",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 7302,
+"name": "Kab. Bulukumba",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 6502,
+"name": "Kab. Bulungan",
+"province_code": 6500,
+"province_name": "Kalimantan Utara"
+},
+{
+"code": 1509,
+"name": "Kab. Bungo",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 7207,
+"name": "Kab. Buol",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 8104,
+"name": "Kab. Buru",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 8109,
+"name": "Kab. Buru Selatan",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 7401,
+"name": "Kab. Buton",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7415,
+"name": "Kab. Buton Selatan",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7414,
+"name": "Kab. Buton Tengah",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7409,
+"name": "Kab. Buton Utara",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 3207,
+"name": "Kab. Ciamis",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3203,
+"name": "Kab. Cianjur",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3301,
+"name": "Kab. Cilacap",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3209,
+"name": "Kab. Cirebon",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1210,
+"name": "Kab. Dairi",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 9436,
+"name": "Kab. Deiyai",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 1212,
+"name": "Kab. Deli Serdang",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 3321,
+"name": "Kab. Demak",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 1311,
+"name": "Kab. Dharmasraya",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 9434,
+"name": "Kab. Dogiyai",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 5205,
+"name": "Kab. Dompu",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 7205,
+"name": "Kab. Donggala",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 1611,
+"name": "Kab. Empat Lawang",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 5311,
+"name": "Kab. Ende",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 7316,
+"name": "Kab. Enrekang",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 9101,
+"name": "Kab. Fak-Fak",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 5309,
+"name": "Kab. Flores Timur",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 3205,
+"name": "Kab. Garut",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1113,
+"name": "Kab. Gayo Lues",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 5104,
+"name": "Kab. Gianyar",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 7502,
+"name": "Kab. Gorontalo",
+"province_code": 7500,
+"province_name": "Gorontalo"
+},
+{
+"code": 7505,
+"name": "Kab. Gorontalo Utara",
+"province_code": 7500,
+"province_name": "Gorontalo"
+},
+{
+"code": 7306,
+"name": "Kab. Gowa",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3525,
+"name": "Kab. Gresik",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3315,
+"name": "Kab. Grobogan",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3403,
+"name": "Kab. Gunung Kidul",
+"province_code": 3400,
+"province_name": "DI Yogyakarta"
+},
+{
+"code": 6211,
+"name": "Kab. Gunung Mas",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 8202,
+"name": "Kab. Halmahera Barat",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 8204,
+"name": "Kab. Halmahera Selatan",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 8201,
+"name": "Kab. Halmahera Tengah",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 8206,
+"name": "Kab. Halmahera Timur",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 8205,
+"name": "Kab. Halmahera Utara",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 6306,
+"name": "Kab. Hulu Sungai Selatan",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 6307,
+"name": "Kab. Hulu Sungai Tengah",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 6308,
+"name": "Kab. Hulu Sungai Utara",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 1215,
+"name": "Kab. Humbang Hasundutan",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1403,
+"name": "Kab. Indragiri Hilir",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 1402,
+"name": "Kab. Indragiri Hulu",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 3212,
+"name": "Kab. Indramayu",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 9435,
+"name": "Kab. Intan Jaya",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 9403,
+"name": "Kab. Jayapura",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 9402,
+"name": "Kab. Jayawijaya",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 3509,
+"name": "Kab. Jember",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 5101,
+"name": "Kab. Jembrana",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 7304,
+"name": "Kab. Jeneponto",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3320,
+"name": "Kab. Jepara",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3517,
+"name": "Kab. Jombang",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 9102,
+"name": "Kab. Kaimana",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 1406,
+"name": "Kab. Kampar",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 6203,
+"name": "Kab. Kapuas",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 6108,
+"name": "Kab. Kapuas Hulu",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 5107,
+"name": "Kab. Karang Asem",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 3313,
+"name": "Kab. Karanganyar",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3215,
+"name": "Kab. Karawang",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 2101,
+"name": "Kab. Karimun",
+"province_code": 2100,
+"province_name": "Kepulauan Riau"
+},
+{
+"code": 1211,
+"name": "Kab. Karo",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 6209,
+"name": "Kab. Katingan",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 1704,
+"name": "Kab. Kaur",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 6111,
+"name": "Kab. Kayong Utara",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 3305,
+"name": "Kab. Kebumen",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3506,
+"name": "Kab. Kediri",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 9420,
+"name": "Kab. Keerom",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 3324,
+"name": "Kab. Kendal",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 1708,
+"name": "Kab. Kepahiang",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 2105,
+"name": "Kab. Kepulauan Anambas",
+"province_code": 2100,
+"province_name": "Kepulauan Riau"
+},
+{
+"code": 8105,
+"name": "Kab. Kepulauan Aru",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 1301,
+"name": "Kab. Kepulauan Mentawai",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 1410,
+"name": "Kab. Kepulauan Meranti",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 7301,
+"name": "Kab. Kepulauan Selayar",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 7108,
+"name": "Kab. Kepulauan Siau Tagulandang Biaro",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 8203,
+"name": "Kab. Kepulauan Sula",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 7104,
+"name": "Kab. Kepulauan Talaud",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 9408,
+"name": "Kab. Kepulauan Yapen",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 1501,
+"name": "Kab. Kerinci",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 6106,
+"name": "Kab. Ketapang",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 3310,
+"name": "Kab. Klaten",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 5105,
+"name": "Kab. Klungkung",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 7404,
+"name": "Kab. Kolaka",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7411,
+"name": "Kab. Kolaka Timur",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7408,
+"name": "Kab. Kolaka Utara",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7403,
+"name": "Kab. Konawe",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7412,
+"name": "Kab. Konawe Kepulauan",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7405,
+"name": "Kab. Konawe Selatan",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7410,
+"name": "Kab. Konawe Utara",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 6302,
+"name": "Kab. Kota Baru",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 6201,
+"name": "Kab. Kotawaringin Barat",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 6202,
+"name": "Kab. Kotawaringin Timur",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 1401,
+"name": "Kab. Kuantan Singingi",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 6112,
+"name": "Kab. Kubu Raya",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 3319,
+"name": "Kab. Kudus",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3401,
+"name": "Kab. Kulon Progo",
+"province_code": 3400,
+"province_name": "DI Yogyakarta"
+},
+{
+"code": 3208,
+"name": "Kab. Kuningan",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 5303,
+"name": "Kab. Kupang",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 6402,
+"name": "Kab. Kutai Barat",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 6403,
+"name": "Kab. Kutai Kertanegara",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 6404,
+"name": "Kab. Kutai Timur",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 1207,
+"name": "Kab. Labuhan Batu",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1222,
+"name": "Kab. Labuhanbatu Selatan",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1223,
+"name": "Kab. Labuhanbatu Utara",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1604,
+"name": "Kab. Lahat",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 6207,
+"name": "Kab. Lamandau",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 3524,
+"name": "Kab. Lamongan",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 1801,
+"name": "Kab. Lampung Barat",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1803,
+"name": "Kab. Lampung Selatan",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1805,
+"name": "Kab. Lampung Tengah",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1804,
+"name": "Kab. Lampung Timur",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1806,
+"name": "Kab. Lampung Utara",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 6103,
+"name": "Kab. Landak",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 1213,
+"name": "Kab. Langkat",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 9430,
+"name": "Kab. Lanny Jaya",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 3602,
+"name": "Kab. Lebak",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 1707,
+"name": "Kab. Lebong",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 5308,
+"name": "Kab. Lembata",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 1308,
+"name": "Kab. Lima Puluh Koto",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 2104,
+"name": "Kab. Lingga",
+"province_code": 2100,
+"province_name": "Kepulauan Riau"
+},
+{
+"code": 5201,
+"name": "Kab. Lombok Barat",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 5202,
+"name": "Kab. Lombok Tengah",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 5203,
+"name": "Kab. Lombok Timur",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 5208,
+"name": "Kab. Lombok Utara",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 3508,
+"name": "Kab. Lumajang",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7317,
+"name": "Kab. Luwu",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 7325,
+"name": "Kab. Luwu Timur",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 7322,
+"name": "Kab. Luwu Utara",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3519,
+"name": "Kab. Madiun",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3308,
+"name": "Kab. Magelang",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3520,
+"name": "Kab. Magetan",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 6411,
+"name": "Kab. Mahakam Ulu",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 3210,
+"name": "Kab. Majalengka",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 7601,
+"name": "Kab. Majene",
+"province_code": 7600,
+"province_name": "Sulawesi Barat"
+},
+{
+"code": 5321,
+"name": "Kab. Malaka",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 3507,
+"name": "Kab. Malang",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 6501,
+"name": "Kab. Malinau",
+"province_code": 6500,
+"province_name": "Kalimantan Utara"
+},
+{
+"code": 8108,
+"name": "Kab. Maluku Barat Daya",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 8103,
+"name": "Kab. Maluku Tengah",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 8102,
+"name": "Kab. Maluku Tenggara",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 8101,
+"name": "Kab. Maluku Tenggara Barat",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 7603,
+"name": "Kab. Mamasa",
+"province_code": 7600,
+"province_name": "Sulawesi Barat"
+},
+{
+"code": 9428,
+"name": "Kab. Mamberamo Raya",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 9431,
+"name": "Kab. Mamberamo Tengah",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 7604,
+"name": "Kab. Mamuju",
+"province_code": 7600,
+"province_name": "Sulawesi Barat"
+},
+{
+"code": 7606,
+"name": "Kab. Mamuju Tengah",
+"province_code": 7600,
+"province_name": "Sulawesi Barat"
+},
+{
+"code": 7605,
+"name": "Kab. Mamuju Utara",
+"province_code": 7600,
+"province_name": "Sulawesi Barat"
+},
+{
+"code": 1202,
+"name": "Kab. Mandailing Natal",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 5313,
+"name": "Kab. Manggarai",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5315,
+"name": "Kab. Manggarai Barat",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5319,
+"name": "Kab. Manggarai Timur",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 9105,
+"name": "Kab. Manokwari",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 9111,
+"name": "Kab. Manokwari Selatan",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 9414,
+"name": "Kab. Mappi",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 7308,
+"name": "Kab. Maros",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 9110,
+"name": "Kab. Maybrat",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 6110,
+"name": "Kab. Melawi",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 6104,
+"name": "Kab. Mempawah",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 1502,
+"name": "Kab. Merangin",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 9401,
+"name": "Kab. Merauke",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 1811,
+"name": "Kab. Mesuji",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 9412,
+"name": "Kab. Mimika",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 7102,
+"name": "Kab. Minahasa",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 7105,
+"name": "Kab. Minahasa Selatan",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 7109,
+"name": "Kab. Minahasa Tenggara",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 7106,
+"name": "Kab. Minahasa Utara",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 3516,
+"name": "Kab. Mojokerto",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7203,
+"name": "Kab. Morowali",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 7212,
+"name": "Kab. Morowali Utara",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 1603,
+"name": "Kab. Muara Enim",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1505,
+"name": "Kab. Muaro Jambi",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 1706,
+"name": "Kab. Muko Muko",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 7402,
+"name": "Kab. Muna",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7413,
+"name": "Kab. Muna Barat",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 6213,
+"name": "Kab. Murung Raya",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 1606,
+"name": "Kab. Musi Banyu Asin",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1605,
+"name": "Kab. Musi Rawas",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1613,
+"name": "Kab. Musi Rawas Utara",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 9404,
+"name": "Kab. Nabire",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 1115,
+"name": "Kab. Nagan Raya",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 5318,
+"name": "Kab. Nagekeo",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 2103,
+"name": "Kab. Natuna",
+"province_code": 2100,
+"province_name": "Kepulauan Riau"
+},
+{
+"code": 9429,
+"name": "Kab. Nduga",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 5312,
+"name": "Kab. Ngada",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 3518,
+"name": "Kab. Nganjuk",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3521,
+"name": "Kab. Ngawi",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 1201,
+"name": "Kab. Nias",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1225,
+"name": "Kab. Nias Barat",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1214,
+"name": "Kab. Nias Selatan",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1224,
+"name": "Kab. Nias Utara",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 6503,
+"name": "Kab. Nunukan",
+"province_code": 6500,
+"province_name": "Kalimantan Utara"
+},
+{
+"code": 1610,
+"name": "Kab. Ogan Ilir",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1602,
+"name": "Kab. Ogan Komering Ilir",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1601,
+"name": "Kab. Ogan Komering Ulu",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1608,
+"name": "Kab. Oku Selatan",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1609,
+"name": "Kab. Oku Timur",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 3501,
+"name": "Kab. Pacitan",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 1221,
+"name": "Kab. Padang Lawas",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1220,
+"name": "Kab. Padang Lawas Utara",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1306,
+"name": "Kab. Padang Pariaman",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 7503,
+"name": "Kab. Pahuwato",
+"province_code": 7500,
+"province_name": "Gorontalo"
+},
+{
+"code": 1216,
+"name": "Kab. Pakpak Bharat",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 3528,
+"name": "Kab. Pamekasan",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3601,
+"name": "Kab. Pandeglang",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 3218,
+"name": "Kab. Pangandaran",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 7309,
+"name": "Kab. Pangkajene Kepulauan",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 9410,
+"name": "Kab. Paniai",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 7208,
+"name": "Kab. Parigi Moutong",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 1309,
+"name": "Kab. Pasaman",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 1312,
+"name": "Kab. Pasaman Barat",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 6401,
+"name": "Kab. Paser",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 3514,
+"name": "Kab. Pasuruan",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3318,
+"name": "Kab. Pati",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 9112,
+"name": "Kab. Pegunungan Arfak",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 9417,
+"name": "Kab. Pegunungan Bintang",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 3326,
+"name": "Kab. Pekalongan",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 1404,
+"name": "Kab. Pelalawan",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 3327,
+"name": "Kab. Pemalang",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 6409,
+"name": "Kab. Penajam Paser Utara",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 1612,
+"name": "Kab. Penukal Abab Lematang Ilir",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 1809,
+"name": "Kab. Pesawaran",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1813,
+"name": "Kab. Pesisir Barat",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1302,
+"name": "Kab. Pesisir Selatan",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 1109,
+"name": "Kab. Pidie",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1118,
+"name": "Kab. Pidie Jaya",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 7315,
+"name": "Kab. Pinrang",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 7602,
+"name": "Kab. Polewali Mandar",
+"province_code": 7600,
+"province_name": "Sulawesi Barat"
+},
+{
+"code": 3502,
+"name": "Kab. Ponorogo",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7204,
+"name": "Kab. Poso",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 1810,
+"name": "Kab. Pringsewu",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 3513,
+"name": "Kab. Probolinggo",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 6210,
+"name": "Kab. Pulang Pisau",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 8207,
+"name": "Kab. Pulau Morotai",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 8208,
+"name": "Kab. Pulau Taliabu",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 9433,
+"name": "Kab. Puncak",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 9411,
+"name": "Kab. Puncak Jaya",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 3303,
+"name": "Kab. Purbalingga",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3214,
+"name": "Kab. Purwakarta",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3306,
+"name": "Kab. Purworejo",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 9108,
+"name": "Kab. Raja Ampat",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 1702,
+"name": "Kab. Rejang Lebong",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 3317,
+"name": "Kab. Rembang",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 1409,
+"name": "Kab. Rokan Hilir",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 1407,
+"name": "Kab. Rokan Hulu",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 5314,
+"name": "Kab. Rote Ndao",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5320,
+"name": "Kab. Sabu Raijua",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 6101,
+"name": "Kab. Sambas",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 1217,
+"name": "Kab. Samosir",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 3527,
+"name": "Kab. Sampang",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 6105,
+"name": "Kab. Sanggau",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 7103,
+"name": "Kab. Sangihe",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 9419,
+"name": "Kab. Sarmi",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 1503,
+"name": "Kab. Sarolangun",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 6109,
+"name": "Kab. Sekadau",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 1705,
+"name": "Kab. Seluma",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 3322,
+"name": "Kab. Semarang",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 8106,
+"name": "Kab. Seram Bagian Barat",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 8107,
+"name": "Kab. Seram Bagian Timur",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 3604,
+"name": "Kab. Serang",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 1218,
+"name": "Kab. Serdang Bedagai",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 6208,
+"name": "Kab. Seruyan",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 1405,
+"name": "Kab. Siak",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 7314,
+"name": "Kab. Sidenreng Rappang",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3515,
+"name": "Kab. Sidoarjo",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7210,
+"name": "Kab. Sigi",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 1304,
+"name": "Kab. Sijunjung",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 5310,
+"name": "Kab. Sikka",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 1209,
+"name": "Kab. Simalungun",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1101,
+"name": "Kab. Simeulue",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 7307,
+"name": "Kab. Sinjai",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 6107,
+"name": "Kab. Sintang",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 3512,
+"name": "Kab. Situbondo",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3404,
+"name": "Kab. Sleman",
+"province_code": 3400,
+"province_name": "DI Yogyakarta"
+},
+{
+"code": 1303,
+"name": "Kab. Solok",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 1310,
+"name": "Kab. Solok Selatan",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 7312,
+"name": "Kab. Soppeng",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 9107,
+"name": "Kab. Sorong",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 9106,
+"name": "Kab. Sorong Selatan",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 3314,
+"name": "Kab. Sragen",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3213,
+"name": "Kab. Subang",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3202,
+"name": "Kab. Sukabumi",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 6206,
+"name": "Kab. Sukamara",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 3311,
+"name": "Kab. Sukoharjo",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 5301,
+"name": "Kab. Sumba Barat",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5317,
+"name": "Kab. Sumba Barat Daya",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5316,
+"name": "Kab. Sumba Tengah",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5302,
+"name": "Kab. Sumba Timur",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5204,
+"name": "Kab. Sumbawa",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 5207,
+"name": "Kab. Sumbawa Barat",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 3211,
+"name": "Kab. Sumedang",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3529,
+"name": "Kab. Sumenep",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 9427,
+"name": "Kab. Supiori",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 6309,
+"name": "Kab. Tabalong",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 5102,
+"name": "Kab. Tabanan",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 7305,
+"name": "Kab. Takalar",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 9109,
+"name": "Kab. Tambrauw",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 6504,
+"name": "Kab. Tana Tidung",
+"province_code": 6500,
+"province_name": "Kalimantan Utara"
+},
+{
+"code": 7318,
+"name": "Kab. Tana Toraja",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 6310,
+"name": "Kab. Tanah Bumbu",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 1305,
+"name": "Kab. Tanah Datar",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 6301,
+"name": "Kab. Tanah Laut",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 3603,
+"name": "Kab. Tangerang",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 1802,
+"name": "Kab. Tanggamus",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1507,
+"name": "Kab. Tanjung Jabung Barat",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 1506,
+"name": "Kab. Tanjung Jabung Timur",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 1203,
+"name": "Kab. Tapanuli Selatan",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1204,
+"name": "Kab. Tapanuli Tengah",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1205,
+"name": "Kab. Tapanuli Utara",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 6305,
+"name": "Kab. Tapin",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 3206,
+"name": "Kab. Tasikmalaya",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1508,
+"name": "Kab. Tebo",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 3328,
+"name": "Kab. Tegal",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 9104,
+"name": "Kab. Teluk Bintuni",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 9103,
+"name": "Kab. Teluk Wondama",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 3323,
+"name": "Kab. Temanggung",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 5304,
+"name": "Kab. Timor Tengah Selatan",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 5305,
+"name": "Kab. Timor Tengah Utara",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 1206,
+"name": "Kab. Toba Samosir",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 7209,
+"name": "Kab. Tojo Una Una",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 7206,
+"name": "Kab. Toli-Toli",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 9418,
+"name": "Kab. Tolikara",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 7326,
+"name": "Kab. Toraja Utara",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3503,
+"name": "Kab. Trenggalek",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3523,
+"name": "Kab. Tuban",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 1808,
+"name": "Kab. Tulang Bawang",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 1812,
+"name": "Kab. Tulang Bawang Barat",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 3504,
+"name": "Kab. Tulungagung",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7313,
+"name": "Kab. Wajo",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 7407,
+"name": "Kab. Wakatobi",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 9426,
+"name": "Kab. Waropen",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 1807,
+"name": "Kab. Way Kanan",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 3312,
+"name": "Kab. Wonogiri",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3307,
+"name": "Kab. Wonosobo",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 9416,
+"name": "Kab. Yahukimo",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 9432,
+"name": "Kab. Yalimo",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 8171,
+"name": "Kota Ambon",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 6471,
+"name": "Kota Balikpapan",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 1171,
+"name": "Kota Banda Aceh",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1871,
+"name": "Kota Bandar Lampung",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 3273,
+"name": "Kota Bandung",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3279,
+"name": "Kota Banjar",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 6372,
+"name": "Kota Banjar Baru",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 6371,
+"name": "Kota Banjarmasin",
+"province_code": 6300,
+"province_name": "Kalimantan Selatan"
+},
+{
+"code": 2171,
+"name": "Kota Batam",
+"province_code": 2100,
+"province_name": "Kepulauan Riau"
+},
+{
+"code": 3579,
+"name": "Kota Batu",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7472,
+"name": "Kota Bau Bau",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 3275,
+"name": "Kota Bekasi",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1771,
+"name": "Kota Bengkulu",
+"province_code": 1700,
+"province_name": "Bengkulu"
+},
+{
+"code": 5272,
+"name": "Kota Bima",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 1276,
+"name": "Kota Binjai",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 7172,
+"name": "Kota Bitung",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 3572,
+"name": "Kota Blitar",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3271,
+"name": "Kota Bogor",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 6474,
+"name": "Kota Bontang",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 1375,
+"name": "Kota Bukittinggi",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 3672,
+"name": "Kota Cilegon",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 3277,
+"name": "Kota Cimahi",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 3274,
+"name": "Kota Cirebon",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 5171,
+"name": "Kota Denpasar",
+"province_code": 5100,
+"province_name": "Bali"
+},
+{
+"code": 3276,
+"name": "Kota Depok",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1473,
+"name": "Kota Dumai",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 7571,
+"name": "Kota Gorontalo",
+"province_code": 7500,
+"province_name": "Gorontalo"
+},
+{
+"code": 1278,
+"name": "Kota Gunungsitoli",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 3174,
+"name": "Kota Jakarta Barat",
+"province_code": 3100,
+"province_name": "DKI Jakarta"
+},
+{
+"code": 3173,
+"name": "Kota Jakarta Pusat",
+"province_code": 3100,
+"province_name": "DKI Jakarta"
+},
+{
+"code": 3171,
+"name": "Kota Jakarta Selatan",
+"province_code": 3100,
+"province_name": "DKI Jakarta"
+},
+{
+"code": 3172,
+"name": "Kota Jakarta Timur",
+"province_code": 3100,
+"province_name": "DKI Jakarta"
+},
+{
+"code": 3175,
+"name": "Kota Jakarta Utara",
+"province_code": 3100,
+"province_name": "DKI Jakarta"
+},
+{
+"code": 1571,
+"name": "Kota Jambi",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 9471,
+"name": "Kota Jayapura",
+"province_code": 9400,
+"province_name": "Papua"
+},
+{
+"code": 3571,
+"name": "Kota Kediri",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7471,
+"name": "Kota Kendari",
+"province_code": 7400,
+"province_name": "Sulawesi Tenggara"
+},
+{
+"code": 7174,
+"name": "Kota Kotamobagu",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 5371,
+"name": "Kota Kupang",
+"province_code": 5300,
+"province_name": "Nusa Tenggara Timur"
+},
+{
+"code": 1173,
+"name": "Kota Langsa",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1174,
+"name": "Kota Lhokseumawe",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 1674,
+"name": "Kota Lubuk Linggau",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 3577,
+"name": "Kota Madiun",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3371,
+"name": "Kota Magelang",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 7371,
+"name": "Kota Makassar",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 3573,
+"name": "Kota Malang",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 7171,
+"name": "Kota Manado",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 5271,
+"name": "Kota Mataram",
+"province_code": 5200,
+"province_name": "Nusa Tenggara Barat"
+},
+{
+"code": 1275,
+"name": "Kota Medan",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1872,
+"name": "Kota Metro",
+"province_code": 1800,
+"province_name": "Lampung"
+},
+{
+"code": 3576,
+"name": "Kota Mojokerto",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 1371,
+"name": "Kota Padang",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 1374,
+"name": "Kota Padang Panjang",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 1277,
+"name": "Kota Padang Sidempuan",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 1673,
+"name": "Kota Pagar Alam",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 6271,
+"name": "Kota Palangka Raya",
+"province_code": 6200,
+"province_name": "Kalimantan Tengah"
+},
+{
+"code": 1671,
+"name": "Kota Palembang",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 7373,
+"name": "Kota Palopo",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 7271,
+"name": "Kota Palu",
+"province_code": 7200,
+"province_name": "Sulawesi Tengah"
+},
+{
+"code": 1971,
+"name": "Kota Pangkal Pinang",
+"province_code": 1900,
+"province_name": "Kep. Bangka Belitung"
+},
+{
+"code": 7372,
+"name": "Kota Pare-Pare",
+"province_code": 7300,
+"province_name": "Sulawesi Selatan"
+},
+{
+"code": 1377,
+"name": "Kota Pariaman",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 3575,
+"name": "Kota Pasuruan",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 1376,
+"name": "Kota Payakumbuh",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 3375,
+"name": "Kota Pekalongan",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 1471,
+"name": "Kota Pekanbaru",
+"province_code": 1400,
+"province_name": "Riau"
+},
+{
+"code": 1273,
+"name": "Kota Pematang Siantar",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 6171,
+"name": "Kota Pontianak",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 1672,
+"name": "Kota Prabumulih",
+"province_code": 1600,
+"province_name": "Sumatera Selatan"
+},
+{
+"code": 3574,
+"name": "Kota Probolinggo",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 1172,
+"name": "Kota Sabang",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 3373,
+"name": "Kota Salatiga",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 6472,
+"name": "Kota Samarinda",
+"province_code": 6400,
+"province_name": "Kalimantan Timur"
+},
+{
+"code": 1373,
+"name": "Kota Sawah Lunto",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 3374,
+"name": "Kota Semarang",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3673,
+"name": "Kota Serang",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 1271,
+"name": "Kota Sibolga",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 6172,
+"name": "Kota Singkawang",
+"province_code": 6100,
+"province_name": "Kalimantan Barat"
+},
+{
+"code": 1372,
+"name": "Kota Solok",
+"province_code": 1300,
+"province_name": "Sumatera Barat"
+},
+{
+"code": 9171,
+"name": "Kota Sorong",
+"province_code": 9100,
+"province_name": "Papua Barat"
+},
+{
+"code": 1175,
+"name": "Kota Subulussalam",
+"province_code": 1100,
+"province_name": "Nanggroe Aceh Darussalam"
+},
+{
+"code": 3272,
+"name": "Kota Sukabumi",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1572,
+"name": "Kota Sungai Penuh",
+"province_code": 1500,
+"province_name": "Jambi"
+},
+{
+"code": 3578,
+"name": "Kota Surabaya",
+"province_code": 3500,
+"province_name": "Jawa Timur"
+},
+{
+"code": 3372,
+"name": "Kota Surakarta",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 3671,
+"name": "Kota Tangerang",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 3674,
+"name": "Kota Tangerang Selatan",
+"province_code": 3600,
+"province_name": "Banten"
+},
+{
+"code": 1272,
+"name": "Kota Tanjung Balai",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 2172,
+"name": "Kota Tanjung Pinang",
+"province_code": 2100,
+"province_name": "Kepulauan Riau"
+},
+{
+"code": 6571,
+"name": "Kota Tarakan",
+"province_code": 6500,
+"province_name": "Kalimantan Utara"
+},
+{
+"code": 3278,
+"name": "Kota Tasikmalaya",
+"province_code": 3200,
+"province_name": "Jawa Barat"
+},
+{
+"code": 1274,
+"name": "Kota Tebing Tinggi",
+"province_code": 1200,
+"province_name": "Sumatera Utara"
+},
+{
+"code": 3376,
+"name": "Kota Tegal",
+"province_code": 3300,
+"province_name": "Jawa Tengah"
+},
+{
+"code": 8271,
+"name": "Kota Ternate",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 8272,
+"name": "Kota Tidore Kepulauan",
+"province_code": 8200,
+"province_name": "Maluku Utara"
+},
+{
+"code": 7173,
+"name": "Kota Tomohon",
+"province_code": 7100,
+"province_name": "Sulawesi Utara"
+},
+{
+"code": 8172,
+"name": "Kota Tual",
+"province_code": 8100,
+"province_name": "Maluku"
+},
+{
+"code": 3471,
+"name": "Kota Yogyakarta",
+"province_code": 3400,
+"province_name": "DI Yogyakarta"
+}
+]
