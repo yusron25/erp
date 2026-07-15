@@ -1,5 +1,7 @@
 # ERP Internal
 
+[![CI](https://github.com/yusron25/erp/actions/workflows/ci.yml/badge.svg)](https://github.com/yusron25/erp/actions/workflows/ci.yml)
+
 Sistem ERP ringkas untuk satu perusahaan (on-premise) dengan 6 modul:
 **Accounting · Invoicing · Purchasing · Tax · Fleet · Employee**.
 Dibangun di atas fondasi akuntansi double-entry — sederhana, modern, mudah dioperasikan.

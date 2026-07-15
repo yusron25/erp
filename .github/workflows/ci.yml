@@ -1,0 +1,98 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend:
+    name: Backend (Django + Postgres)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: erp
+          POSTGRES_PASSWORD: erp
+          POSTGRES_DB: erp
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U erp"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      DJANGO_SECRET_KEY: ci-dummy-secret-key-not-for-production-0123456789abcdef
+      DEBUG: "True"
+      DATABASE_URL: postgres://erp:erp@localhost:5432/erp
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Django system check
+        run: python manage.py check
+      - name: Migrations are complete (no missing migrations)
+        run: python manage.py makemigrations --check --dry-run
+      - name: Bootstrap clean DB (migrate + seeds)
+        run: python manage.py bootstrap_prod
+      - name: BPOM report generator smoke (openpyxl + xlwt)
+        run: |
+          python - <<'PY'
+          import django, os
+          os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
+          django.setup()
+          from apps.core.models import Company
+          from apps.bpom.services import build_pemasukan, build_penyaluran
+          co = Company.objects.first()
+          assert co, "bootstrap should have created a company"
+          for fmt in ("xlsx", "xls"):
+              assert len(build_pemasukan(co, 2026, 1, fmt)) > 1000, f"PM {fmt} empty"
+              assert len(build_penyaluran(co, 2026, 1, fmt)) > 1000, f"PY {fmt} empty"
+          print("BPOM generator OK (both formats).")
+          PY
+
+  frontend:
+    name: Frontend (type-check + build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Type-check + production build (tsc -b && vite build)
+        run: npm run build
+
+  docker:
+    name: Docker images + compose validation
+    runs-on: ubuntu-latest
+    env:
+      DJANGO_SECRET_KEY: ci-dummy-secret-key
+      POSTGRES_PASSWORD: ci-dummy
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate compose config (base + HTTPS override)
+        run: |
+          docker compose config -q
+          docker compose -f docker-compose.yml -f docker-compose.https.yml config -q
+      - name: Build backend image
+        run: docker build -t erp-backend ./backend
+      - name: Build frontend image
+        run: docker build -t erp-frontend ./frontend
